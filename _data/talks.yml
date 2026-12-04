@@ -6,13 +6,25 @@
 #   slides    - path to a local PDF under assets/pdf/ (e.g. talks/My_Talk.pdf)
 #   video     - link to a recording of the talk
 
-- title: "When AI Leaves the Lab: Building Physical AI People Can Trust"
+- title: "Agreeing on What to Do: Cooperative Distributed Multi-Agent Planning"
+  venue: "Winter School on Decentralised Trust 2026"
+  venue_url: https://www.cse.iitm.ac.in/~augustine/winter_school_schedule.html
+  date: "December 2026"
+  slides: talks/CyStar_2026_MAP.pdf
+
+- title: "When AI Leaves the Lab: Building Physical AI that People Can Trust"
+  venue: "Department of CSE, IIT Guwahati"
+  venue_url: https://www.iitg.ac.in/cse/
+  date: "November 2026"
+  slides: talks/IITG_2026_Talk.pdf
+
+- title: "When AI Leaves the Lab: Building Physical AI that People Can Trust"
   venue: "DevFest, Google Developer Group Chennai"
   venue_url: https://devfest.gdgchennai.in/
   date: "October 2026"
   slides: talks/GDGC_DevFest_2026.pdf
 
-- title: "When AI Leaves the Lab: Building Physical AI People Can Trust"
+- title: "When AI Leaves the Lab: Building Physical AI that People Can Trust"
   venue: "Dagstuhl Seminar on User-Aligned Assessment of AI Systems"
   venue_url: https://www.dagstuhl.de/26051
   date: "Jan 2026"
